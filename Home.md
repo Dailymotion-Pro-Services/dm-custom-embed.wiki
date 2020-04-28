@@ -1,1 +1,1 @@
-Welcome to the dm-custom-embed wiki!
+This library is a container of Dailymotion player to get an easy way to embed to your website programmatically.
