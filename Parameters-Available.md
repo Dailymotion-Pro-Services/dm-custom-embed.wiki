@@ -62,6 +62,7 @@ Disable Picture-in-Picture
 
 21. scrollToPause: boolean;
 Set the video to pause when it is not in the viewport
+
 **How to write it on code**
 ```
 <div class="dm-player"
