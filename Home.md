@@ -1,1 +1,1 @@
-This library is a container of Dailymotion player to easily embed it to your website programmatically.
+This library is a container of Dailymotion player to easily embed it onto your website programmatically.
