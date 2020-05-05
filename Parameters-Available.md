@@ -1,70 +1,67 @@
-There are several parameters to make this player works
+There are several parameters to make your player custom embed work. The first 3 are mandatory, the rest is optional.
 
 1. cpeId: string;
-This is mandatory, you can get CPE ID from partner HQ on template tabs, inside embed menu. If you have more than 1 you need to separate it with ",". If you have different behavior between desktop and mobile, you need 2 CPE ID
+This is mandatory, you can get CPE ID from Dailymotion partner HQ in the template tab, inside the embed menu. If you have more than 1 video player template (for instance if you have several web domains), you need to separate them with ",". If you want to apply different behaviours between desktop and mobile, you need 2 CPE IDs for instance.
 
 2. sort: string;
-This is mandatory, which sort to use. List of available values: https://developer.dailymotion.com/api#video-sort-filter
+This is mandatory, this will determine which sorting method to use to retrieve a video from your catalogue or 2rd parties catalogue. An example could be relevance, visited in the last month or most recent. List of available values: https://developer.dailymotion.com/api#video-sort-filter
 
 3. owners: string;
-This is mandatory, you can put xid OR username of the channels to search. To put more than 1 you can separate by ","
+This is mandatory, you need to put the username of the channels from which the script will search content. If your channel name URL is www.dailymotion.com/channelABC then your username is channelABC. This is case sensitive, meaning channelABC is not the same as Channelabc. To put more than 1 you can separate by ","
 
 4. category: string;
-Category to filter. List of available values: https://api.dailymotion.com/channels
+Content category to filter. List of available values: https://api.dailymotion.com/channels
 
 5. excludeIds: string;
-xid of videos to exclude. To put more than on id you can separate by ","
+xid of videos to exclude. You can find the xid of any video by going on dailymotion.com and looking at the URL address in your browser for a given video. To put more than one id, you can separate them by ","
 
 6. searchInPlaylist: string | boolean;   
-Search in a playlist ? provide playlist xid OR false
+Search in a playlist ? Just provide playlist xid OR false
 
 7. syndication: string;
-Syndication key. You need this if the video you show is not yours
+Syndication key. Needed if the video content does not belong to your channel / network of channels AND/OR if you embed the Dailymotion video player into specific 3rd party environments (Google AMP, Facebook IA, OTT products, in-app, operated but not owned web domains...). This enhances tracking and targeting.
     
 8. queueEnable: boolean;
-Enable video queue. This is a hidden container on the right side contained some thumbnails, you can see it when you hover the video player or waiting for the video ends
+Enable video queue. This is a hidden container on the right side of the video player which displays a playlist of related video contents or most recently contents uploaded by your channel, you can see it when you hover on the video player or when the video ends
     
 9. queueEnableNext: boolean;
-Enable video queue autoplay next. This is a function that fired when the video ends
+Enable the next video in the queue to autoplay next. This is a function that fires when the video ends
 
 10. controls: boolean;   
 Shows player controls
     
 11. adsParams: string;
-Parameter to be included on every embedding the player
+Parameter to be included on every embeds of the player
     
 12. language: string;
-Language of videos. List of available values here: https://developer.dailymotion.com/api/partners#languages
+Language of the video if you want to target specific languages only for a website. List of available values here: https://developer.dailymotion.com/api/partners#languages
 
 13. keywordsSelector: string;
-Define which meta tag you'll use for contextual embed. If you leave it blank it will get the `<h1>`
+Define which meta tag you will use for the contextual embed. If you leave it blank it will get the `<h1>` the words in the meta tag will be chunked, sanitised and matched against your own video catalogue or the video catalogue of the 3rd parties you include in your script.
     
 14. getUpdatedVideo: boolean;
-Assign false for the video inventory that is not up to date
+Assign false for the video catalogue that is not up to date
     
 15. preVideoTitle: string;
-Title before video player. I.E. "See also:, Recommended videos"
+A custom section title before the video player embed, i.e. "See also:, Recommended videos"
     
 16. showVideoTitle: boolean;
-Show a video title or not, set true if need to show video title
+Show video title or not, set true if need to show video title
     
 17. showInfoCard: boolean;
-Info of the video in a card below the video player. If you show the Info Card then you don't need to set `showVideoTitle`
+Info of the video in a card below the video player. If you show the Info Card then you don't need to set `showVideoTitle` as the info card contains both video title, description and publisher logo.
     
 18. pipAtStart: boolean;
-Show Picture-in-Picture at start
+Show Picture-in-Picture at start (at start means as soon as the web page loads). PIP player is a floating player that appears in one of the corners of your web page, based on your choice.
     
 19. noStp: boolean;
-No scroll to play, it means when the video is on a viewport the video need to click by a user
+No scroll to play: this means that when the video is in viewport it will be in click to play and will require user interaction
     
 20. noPip: boolean;
 Disable Picture-in-Picture
 
 21. scrollToPause: boolean;
 Set the video to pause when it is not in the viewport
-    
-
-
 **How to write it on code**
 ```
 <div class="dm-player"
