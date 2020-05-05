@@ -19,7 +19,7 @@ You need to do 2 things to embed the video.
 <div class="dm-player" cpeId="5df6e56e3e8c0962957f6a74,5df6e56e3e8c0962957f6a74" sort="relevance" owners="yourchannelname"></div>
 ```
 
-### Embed with a title before video player
+### Embed with a section title before video player
 
 By default, the text position is on the `center`
 
@@ -27,7 +27,7 @@ By default, the text position is on the `center`
 <div class="dm-player" cpeId="5df6e56e3e8c0962957f6a74,5df6e56e3e8c0962957f6a74" sort="relevance" owners="yourchannelname" preVideoTitle="See also:"></div>
 ```
 
-### Embed with the video title
+### Embed with the video title 
 
 By default, the text position is on the `center` and the font style is `italic`
 
@@ -37,7 +37,7 @@ By default, the text position is on the `center` and the font style is `italic`
 
 ### Embed with info card below the player
 
-The info card is a card which contains title, description, and logo of the publisher to provide context to your users.
+The info card is a card which contains altogether the video title, description, and logo of the publisher to provide greater context to your users.
 
 ```
 <div class="dm-player" cpeId="5df6e56e3e8c0962957f6a74,5df6e56e3e8c0962957f6a74" sort="relevance" owners="yourchannelname" showInfoCard="true"></div>
