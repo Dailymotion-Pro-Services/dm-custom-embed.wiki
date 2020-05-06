@@ -3,7 +3,7 @@
 There are 2 ways to attach this library to your website. First, download the library and host it to your server. 
 Second, using cdn on jsdelivr, for this we only suggest for test/development purposes.
 
-1. Download latest release in this repository [latest release](https://github.com/DMVS-APAC/dm-custom-embed/releases)
+1. Download latest release in this repository [latest release](https://github.com/DMVS-APAC/dm-custom-embed/releases). The latest script is exist on `dist` folder
 2. You can use cdn directly for test purposes using this [latest version cdn](https://cdn.jsdelivr.net/npm/@dmvs-apac/dm-custom-embed/dist/dm-ce.min.js)
 
 ### Start Embedding
