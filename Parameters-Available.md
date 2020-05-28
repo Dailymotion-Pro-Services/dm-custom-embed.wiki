@@ -63,6 +63,9 @@ Disable Picture-in-Picture
 21. scrollToPause: boolean;
 Set the video to pause when it is not in the viewport
 
+22. startDate: string;
+Set a start date to find a video. You should follow this format "YYYY-MM-DD" e.g. "2020-04-01"
+
 **How to write it on code**
 ```
 <div class="dm-player"
@@ -87,6 +90,7 @@ Set the video to pause when it is not in the viewport
    noStp="false"
    noPip="false"
    scrollToPause="true"
+   startDate="2020-04-01"
 ></div>
 ```
 
