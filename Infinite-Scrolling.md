@@ -1,4 +1,4 @@
-This is an example of how using this library with Infinite Scrolling. In this example, we are using a third-party library and purely HTML and JS Stuff. This is for limited example only, if you have another case you can open an issue or contact me directly.
+This is an example of how using this library with Infinite Scrolling. In this example, we are using a third-party library and purely HTML and JS Stuff. This is for limited example only, if you have another case you can open an issue or contact us directly.
 
 **Basic HTML**
 ```
