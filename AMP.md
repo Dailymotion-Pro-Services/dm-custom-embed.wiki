@@ -12,7 +12,7 @@ We will need these files later to be called by amp component
 
 ## `amp-video-iframe` required
 
-**Put code below to your `<head>` page
+**Put code below to your `<head>` page**
 ```
 <link rel="preload" as="script" href="https://cdn.ampproject.org/v0/amp-video-iframe-0.1.js">
 <script async custom-element="amp-video-iframe" src="https://cdn.ampproject.org/v0/amp-video-iframe-0.1.js"></script>
