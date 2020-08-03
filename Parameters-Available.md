@@ -1,12 +1,15 @@
 There are several parameters to make your player custom embed work. The first 3 are mandatory, the rest is optional.
 
 1. cpeId: string;
+
 This is mandatory, you can get CPE ID from Dailymotion partner HQ in the template tab, inside the embed menu. If you have more than 1 video player template (for instance if you have several web domains), you need to separate them with ",". If you want to apply different behaviours between desktop and mobile, you need 2 CPE IDs for instance.
 
 2. sort: string;
+
 This is mandatory, this will determine which sorting method to use to retrieve a video from your catalogue or 2rd parties catalogue. An example could be relevance, visited in the last month or most recent. List of available values: https://developer.dailymotion.com/api#video-sort-filter
 
 3. owners: string;
+
 This is mandatory, you need to put the username of the channels from which the script will search content. If your channel name URL is www.dailymotion.com/channelABC then your username is channelABC. This is case sensitive, meaning channelABC is not the same as Channelabc. To put more than 1 you can separate by ","
 
 4. category: string;
