@@ -70,20 +70,29 @@ The show video title or not, set true if need to show video title
     
 17. showInfoCard: boolean;
 Info of the video in a card below the video player. If you show the Info Card then you don't need to set `showVideoTitle` as the info card contains both video title, description, and publisher logo.
+
+18. showOutsidePlaylist: boolean;
+Showing the playlist outside the player. By default, the value is `false` and the playlist is inside the video player.
+
+19. adHideControls: boolean;
+It's a hack to hide the Dailymotion controls to make a user can click/tap the skip button. Once the ad finish/end the controls will appear again.
+
+20. closeButton: boolean;
+It's custom close button to close the video player
     
-18. pipAtStart: boolean;
+21. pipAtStart: boolean;
 Show Picture-in-Picture at the start (at the start means as soon as the web page loads). PIP player is a floating player that appears in one of the corners of your web page, based on your choice.
     
-19. noStp: boolean;
+22. noStp: boolean;
 No scroll to play: this means that when the video is in viewport it will be in click to play and will require user interaction
     
-20. noPip: boolean;
+23. noPip: boolean;
 Disable Picture-in-Picture
 
-21. scrollToPause: boolean;
+24. scrollToPause: boolean;
 Set the video to pause when it is not in the viewport
 
-22. startDate: string;
+25. startDate: string;
 Set a start date to find a video. You should follow this format "YYYY-MM-DD" e.g. "2020-04-01"
 
 **How to write it on code**
@@ -104,6 +113,9 @@ Set a start date to find a video. You should follow this format "YYYY-MM-DD" e.g
    preVideoTitle="See also:"
    showVideoTitle="true"
    showInfoCard="true"
+   showOutsidePlaylist="false"
+   adHideControls="false"
+   closeButton="false"
    autoPlayMute="true"
    queueEnable="false"
    queueEnableNext="false"
