@@ -95,6 +95,9 @@ Set the video to pause when it is not in the viewport
 25. startDate: string;
 Set a start date to find a video. You should follow this format "YYYY-MM-DD" e.g. "2020-04-01"
 
+26. videoId: string;
+Set video-id directly to the tag
+
 **How to write it on code**
 ```
 <div class="dm-player"
@@ -124,6 +127,7 @@ Set a start date to find a video. You should follow this format "YYYY-MM-DD" e.g
    noPip="false"
    scrollToPause="true"
    startDate="2020-04-01"
+   videoId="x7webup"
 ></div>
 ```
 
