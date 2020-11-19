@@ -98,6 +98,9 @@ Set a start date to find a video. You should follow this format "YYYY-MM-DD" e.g
 26. videoId: string;
 Set video-id directly to the tag
 
+27. blockKeywords: string;
+Set block keywords
+
 **How to write it on code**
 ```
 <div class="dm-player"
@@ -128,6 +131,7 @@ Set video-id directly to the tag
    scrollToPause="true"
    startDate="2020-04-01"
    videoId="x7webup"
+   blockKeywords="restricted,keywords,here"
 ></div>
 ```
 
