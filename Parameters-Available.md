@@ -2,11 +2,11 @@ There are several parameters to make your player custom embed work. The first 3 
 
 1. cpeId: string;
 
-This is mandatory, you can get CPE ID from Dailymotion partner HQ in the template tab, inside the embed menu. If you have more than 1 video player template (for instance if you have several web domains), you need to separate them with ",". If you want to apply different behaviours between desktop and mobile, you need 2 CPE IDs for instance.
+This is mandatory, you can get CPE ID from Dailymotion partner HQ in the template tab, inside the embed menu. If you have more than 1 video player template (for instance if you have several web domains), you need to separate them with ",". If you want to apply different behaviors between desktop and mobile, you need 2 CPE IDs for instance.
 
 2. sort: string;
 
-This is mandatory, this will determine which sorting method to use to retrieve a video from your catalog or 2nd parties catalog. An example could be relevance, visited in the last month or most recent. Now you can have more than 1 sorting parameters by adding your next sort param using a comma (don't add space please). List of available values: https://developer.dailymotion.com/api#video-sort-filter
+This is mandatory, this will determine which sorting method to use to retrieve a video from your catalog or 2nd parties catalog. An example could be relevance, visited in the last month, or most recent. Now you can have more than 1 sorting parameter by adding your next sort param using a comma (**don't add space please**). List of available values: https://developer.dailymotion.com/api#video-sort-filter
 
 3. owners: string;
 
@@ -26,7 +26,7 @@ Search in a playlist ? Just provide playlist xid OR false
 
 7. syndication: string;
 
-Syndication key. Needed if the video content does not belong to your channel / network of channels AND/OR if you embed the Dailymotion video player into specific 3rd party environments (Google AMP, Facebook IA, OTT products, in-app, operated but not owned web domains...). This enhances tracking and targeting.
+Syndication key. Needed if the video content does not belong to your channel/network of channels AND/OR if you embed the Dailymotion video player into specific 3rd party environments (Google AMP, Facebook IA, OTT products, in-app, operated but not owned web domains...). This enhances tracking and targeting.
     
 8. queueEnable: boolean;
 
@@ -54,7 +54,7 @@ Define which meta tag you will use for the contextual embed. If you leave it bla
 
 14. rangeDay: number[];
 
-This is a finding video based on range day. It can be 30 days, 1 day, or 120 days. You can add it more than one for multiple sort params. E.g. 30,0 (don't add space please)
+This is related to the `sort` parameter for finding video based on range day. It can be 30 days, 1 day, or 120 days. The range day is from today to the value defined. The format depends on the `sort` parameter. E.g. `sort="relevance,recent,random" rangeDay="7,10,0"` orr `sort="recent,random" rangeDay="30,0"` (**don't add space please**)
     
 14. getUpdatedVideo: boolean;
 
@@ -104,7 +104,7 @@ Set block keywords
 **How to write it on code**
 ```
 <div class="dm-player"
-   sort="relevance,recent"
+   sort="relevance,recent,random"
    owners="yourchannelname"
    category="categoryname"
    excludeIds="videoid,videoid"
@@ -114,7 +114,7 @@ Set block keywords
    adsParams="contextual"
    cpeid="5df6e56e3e8c0962957f6a74,5df6e56e3e8c0962957f6a74"
    keywordsSelector="meta[name='keywords']"
-   rangeDay="30,0"
+   rangeDay="30,0,30"
    getUpdatedVideo="true"
    preVideoTitle="See also:"
    showVideoTitle="true"
