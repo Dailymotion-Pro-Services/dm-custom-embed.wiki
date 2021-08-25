@@ -1,1 +1,1 @@
-This library is a container of Dailymotion player to easily embed it onto your website programmatically.
+We don't continue this, please refer to this documentation instead [Custom Embed V2](https://dmvs-apac.github.io/custom-embed-v2/)
